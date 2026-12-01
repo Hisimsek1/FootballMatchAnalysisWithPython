@@ -6,10 +6,31 @@ Event-level tactical analysis of football matches using [StatsBomb open data](ht
 
 | Folder | Match | Competition | Visualizations |
 |--------|-------|-------------|----------------|
+| [Tottenham-Liverpool2019](./Tottenham-Liverpool2019/) | Tottenham Hotspur 0–2 Liverpool · Madrid | UEFA Champions League 2019 Final | 16 |
 | [France-Argentina2022](./France-Argentina2022/) | Argentina 3–3 France (AET) · Argentina won 4–2 on penalties | FIFA World Cup 2022 Final | 14 |
 | [France-Croatia2018](./France-Croatia2018/) | France 4–2 Croatia | FIFA World Cup 2018 Final | 24 |
 | [Italy-England2020](./Italy-England2020/) | Italy 1–1 England (AET) · Italy won 3–2 on penalties · Wembley Stadium | UEFA Euro 2020 Final | 27 |
 | [Spain-England2024](./Spain-England2024/) | Spain 2–1 England · Olympiastadion, Berlin | UEFA Euro 2024 Final | 25 |
+
+---
+
+### Tottenham vs Liverpool — Champions League 2019 Final
+
+**Shot Map (xG bubbles)**
+
+![Shot Map Champions League 2019](Tottenham-Liverpool2019/figures/gorsel_03_shot_map.png)
+
+**Pass Networks**
+
+![Pass Networks Champions League 2019](Tottenham-Liverpool2019/figures/gorsel_04_pass_networks.png)
+
+**xG Timeline**
+
+![xG Timeline Champions League 2019](Tottenham-Liverpool2019/figures/gorsel_12_xg_timeline.png)
+
+**Team Stats Comparison**
+
+![Team Stats Champions League 2019](Tottenham-Liverpool2019/figures/gorsel_16_team_stats.png)
 
 ---
 
@@ -144,6 +165,12 @@ Python 3.8+ required.
 ```
 MatchAnalysis/
 ├── README.md
+├── Tottenham-Liverpool2019/
+│   ├── 01_data_pipeline.ipynb    # discover fixture, fetch, validate and cache
+│   ├── 02_visualizations.ipynb   # complete catalog + shot freeze frames
+│   ├── requirements.txt          # dependencies for this match
+│   ├── cache/                    # ignored API responses and processed data
+│   └── figures/                  # 16 output PNGs at 300 dpi
 ├── France-Argentina2022/
 │   ├── 01_data_pipeline.ipynb    # fetch + cache data
 │   ├── 02_visualizations.ipynb   # render all figures
