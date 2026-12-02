@@ -11,6 +11,7 @@ Italy-England2020/_run_viz.py
 Italy-England2020/_run_pipeline.py
 
 # Python
+.venv/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/

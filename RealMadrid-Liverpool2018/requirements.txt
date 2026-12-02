@@ -1,0 +1,10 @@
+statsbombpy==1.22.0
+mplsoccer==1.8.1
+matplotlib
+numpy
+pandas
+scipy
+nbformat
+nbclient
+nbconvert
+ipykernel
