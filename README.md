@@ -6,11 +6,36 @@ Event-level tactical analysis of football matches using [StatsBomb open data](ht
 
 | Folder | Match | Competition | Visualizations |
 |--------|-------|-------------|----------------|
+| [RealMadrid-Liverpool2018](./RealMadrid-Liverpool2018/) | Real Madrid 3–1 Liverpool · Kyiv | UEFA Champions League 2018 Final | 16 |
 | [Tottenham-Liverpool2019](./Tottenham-Liverpool2019/) | Tottenham Hotspur 0–2 Liverpool · Madrid | UEFA Champions League 2019 Final | 16 |
 | [France-Argentina2022](./France-Argentina2022/) | Argentina 3–3 France (AET) · Argentina won 4–2 on penalties | FIFA World Cup 2022 Final | 14 |
 | [France-Croatia2018](./France-Croatia2018/) | France 4–2 Croatia | FIFA World Cup 2018 Final | 24 |
 | [Italy-England2020](./Italy-England2020/) | Italy 1–1 England (AET) · Italy won 3–2 on penalties · Wembley Stadium | UEFA Euro 2020 Final | 27 |
 | [Spain-England2024](./Spain-England2024/) | Spain 2–1 England · Olympiastadion, Berlin | UEFA Euro 2024 Final | 25 |
+
+---
+
+### Real Madrid vs Liverpool — Champions League 2018 Final
+
+**Shot Map (xG bubbles)**
+
+![Shot Map Champions League 2018](RealMadrid-Liverpool2018/figures/gorsel_03_shot_map.png)
+
+**Pass Networks (before each team's first substitution)**
+
+![Pass Networks Champions League 2018](RealMadrid-Liverpool2018/figures/gorsel_04_pass_networks.png)
+
+**Goal Buildups (all four goals)**
+
+![Goal Buildups Champions League 2018](RealMadrid-Liverpool2018/figures/gorsel_10_goal_buildups.png)
+
+**xG Timeline**
+
+![xG Timeline Champions League 2018](RealMadrid-Liverpool2018/figures/gorsel_12_xg_timeline.png)
+
+**Team Stats Comparison**
+
+![Team Stats Champions League 2018](RealMadrid-Liverpool2018/figures/gorsel_16_team_stats.png)
 
 ---
 
@@ -164,6 +189,12 @@ Python 3.8+ required.
 
 ```
 MatchAnalysis/
+├── RealMadrid-Liverpool2018/
+│   ├── 01_data_pipeline.ipynb    # discover fixture, validate and cache
+│   ├── 02_visualizations.ipynb   # 16 analyses, including four goal snapshots
+│   ├── requirements.txt
+│   ├── cache/                    # ignored API responses and processed data
+│   └── figures/                  # 16 output PNGs at 300 dpi
 ├── README.md
 ├── Tottenham-Liverpool2019/
 │   ├── 01_data_pipeline.ipynb    # discover fixture, fetch, validate and cache
